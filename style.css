@@ -1,0 +1,189 @@
+/* Betű link */
+
+.zen-loop-regular {
+  font-family: "Zen Loop", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.rubik-scribble-regular {
+  font-family: "Rubik Scribble", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.clicker-script-regular {
+  font-family: "Clicker Script", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+/* Body Beállítások */
+
+body {
+    background-image: url(https://image.fonwall.ru/o/hj/wallpaper-snow-hills-sky-clouds.jpeg?auto=compress&fit=crop&w=2560&h=1440&domain=img3.fonwall.ru);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+/* H1, H2 és P beállítások */
+
+h1, h2, p {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1 {
+    font-size: 32pt;
+}
+
+h2 {
+    font-size: 25pt;
+}
+
+p {
+    font-size: 20pt;
+    color: white;
+}
+
+header h1 {
+    font-family: "Zen Loop", cursive;
+    font-size: 55pt;
+}
+
+header h2 {
+    font-family: "Zen Loop", cursive;
+    font-size: 27pt;
+}
+
+header {
+    text-align: center;
+    backdrop-filter: blur(15px);
+    width: 850px;
+    height: 180px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 25px;
+    margin-bottom: 25px;
+    border-radius: 48px;
+    border: 2px solid white;
+}
+
+nav {
+    display: block;
+    width: 850px;
+    height: 100px;
+    border: 2px solid white;
+    margin-left: auto;
+    margin-right: auto;
+    backdrop-filter: blur(58px);
+    border-radius: 100px;
+}
+
+ul {
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    list-style-type: none;
+    justify-content: center;
+    align-items: center;
+    margin-left: auto;
+    margin-right: auto;
+    margin-right: 45px;
+    padding-top: 20px;
+    
+}
+
+nav li {
+    padding-left: 25px;
+    display: inlin;
+}
+
+nav a {
+    color: white;
+    font-family: "Rubik Scribble", system-ui;
+    text-decoration: none;
+    font-size: 18pt;
+}
+
+li:hover {
+    transform: scale(1.05);
+    transition: 0.75s;
+}
+
+li:not(:hover) {
+    transform: scale(1);
+    transition: 0.75s;
+}
+
+a:hover {
+    color: black;
+}
+
+a:not(:hover) {
+    color: white;
+    
+}
+
+
+/* Index Tartalom */
+
+#content-index {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 1080px;
+    height: 1080px;
+    backdrop-filter: blur(15px);
+    border-radius: 58px;
+    margin-top: 25px;
+    margin-bottom: 25px; 
+}
+
+#content-index h1, p {
+    padding-left: 25px;
+    padding-right: 25px;
+    padding-top: 25px;
+}
+
+#content-index p {
+    font-weight: 650;
+}
+
+#content-index h2 {
+    padding-left: 25px;
+}
+
+#content-index a {
+    color: black;
+}
+
+img:hover {
+    rotate: 5deg;
+    transition: 0.5s;
+    transform: scale(1.05);
+}
+
+img:not(:hover) {
+    rotate: 0;
+    transition: 0.5s;
+    transform: scale(1);
+}
+
+#kep1-regi-karacsony {
+    padding-left: 250px;
+}
+
+#content-index a {
+    color: white;
+    
+}
+
+#content-index h1 {
+    color: white;
+}
+
+iframe {
+    margin-left: 150px;
+    padding-top: 50px;
+}
+
